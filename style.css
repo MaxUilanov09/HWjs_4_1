@@ -1,0 +1,24 @@
+.image__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 90%;
+    margin: 0 5%;
+    padding: 0;
+    list-style: none;
+    gap: 10px;
+}
+
+.image__item {
+    width: 30%;
+    height: 20%;
+}
+
+.image__image {
+    width: 100%;
+    height: 100%;
+}
+
+.image__item:hover {
+  cursor: zoom-in;
+}
